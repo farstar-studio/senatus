@@ -1,0 +1,33 @@
+{
+  "name": "senatus",
+  "version": "0.0.1",
+  "description": "Bring Senatus AI characters into Claude Code, Codex and other agent tools. Placeholder release: nothing is installable yet.",
+  "keywords": [
+    "senatus",
+    "ai",
+    "agent",
+    "character",
+    "persona",
+    "claude-code",
+    "codex",
+    "skills"
+  ],
+  "homepage": "https://senatus.dev",
+  "bugs": {
+    "url": "https://github.com/farstar-studio/senatus/issues",
+    "email": "support@senatus.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farstar-studio/senatus.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Far Star Studio Ltd. <support@senatus.dev>",
+  "type": "module",
+  "bin": {
+    "senatus": "bin/senatus.js"
+  },
+  "files": [
+    "bin"
+  ]
+}
