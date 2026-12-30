@@ -10,7 +10,7 @@ Nothing is installable yet. The `senatus` package on npm is a placeholder: `npx 
 
 ## Releases
 
-Versions are published to npm from this repository by GitHub Actions when a `v*` tag is pushed, using npm trusted publishing, so each release carries a provenance statement that links it to the commit it was built from.
+Pushing a `v*` tag makes GitHub Actions stage the version on npm with trusted publishing, so no npm token is stored here and each release carries a provenance statement that links it to the commit it was built from. A staged version goes live only after a maintainer approves it with two-factor authentication.
 
 ## License
 
